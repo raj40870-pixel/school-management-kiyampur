@@ -2,3 +2,7 @@ node_modules
 dist
 .env
 .DS_Store
+/data/attendance.json
+/data/attendance.json.tmp
+/data/students.json
+/data/teachers.json
