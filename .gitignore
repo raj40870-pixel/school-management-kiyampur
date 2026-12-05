@@ -6,5 +6,6 @@ dist
 /data/attendance.json.tmp
 /data/students.json
 /data/teachers.json
+/data/private/
 /generate_credentials_pdf.py
 /public/images/pdf_preview_p1.png
