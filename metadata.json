@@ -1,0 +1,6 @@
+{
+  "name": "GSSSS Kiyampur Smart School Portal",
+  "description": "Official Academic Portal & UMS for Govt. Sen. Sec. Smart School Kiyampur (Amritsar) — UDISE 03020101002.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
