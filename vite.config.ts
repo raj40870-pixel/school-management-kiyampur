@@ -23,6 +23,10 @@ export default defineConfig(() => {
             return;
           }
           const distDir = path.resolve(rootDir, 'dist');
+          const distRedirects = path.resolve(distDir, '_redirects');
+          if (fs.existsSync(distRedirects)) {
+            fs.rmSync(distRedirects, {force: true});
+          }
           const srcAssets = path.resolve(rootDir, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
